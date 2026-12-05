@@ -1,148 +1,148 @@
 def get_type_name(value):
     # Return the type name of value.
-    pass
+    return type(value).__name__
 
 
 def to_int(value):
     # Convert value to an integer.
-    pass
+    return int(value)
 
 
 def to_float(value):
     # Convert value to a float.
-    pass
+    return float(value)
 
 
 def to_str(value):
     # Convert value to a string.
-    pass
+    return str(value)
 
 
 def to_bool(value):
     # Convert value to a boolean.
-    pass
+    return bool(value)
 
 
 def is_integer(value):
     # Check if value is an integer. bool is not an integer here.
-    pass
+    return isinstance(value, int) and not isinstance(value, bool)
 
 
 def is_float(value):
     # Check if value is a float.
-    pass
+    return isinstance(value, float)
 
 
 def true_division_type(a, b):
     # Return the type name of a / b. True division always returns a float.
-    pass
+    return type(a / b).__name__
 
 
 def floor_division_type(a, b):
     # Return the type name of a // b. The result type depends on the operands.
-    pass
+    return type(a // b).__name__
 
 
 def truncate(value):
     # Return value as an integer truncated toward zero (not rounded).
-    pass
+    return int(value)
 
 
 def sum_of_tenths():
     # Return the sum of 0.1 and 0.2.
-    pass
+    return 0.1 + 0.2
 
 
 def repeat(text, times):
     # Return text repeated times times (text * times).
-    pass
+    return text * times
 
 
 def to_bytes(text):
     # Return text encoded to bytes (utf-8).
-    pass
+    return text.encode('utf-8')
 
 
 def is_none(value):
     # Check if value is None. Only None - not 0, "", [] or False.
-    pass
+    return value is None
 
 
 def add_one(value):
     # Return value + 1. Must stay exact even for very large integers.
-    pass
+    return value + 1
 
 
 def append_item(items, item):
     # Append item to the list in place and return None.
-    pass
+    items.append(item)
 
 
 def try_assign_string_index(text):
     # Try to assign "J" to text[0]. Strings are immutable, so this raises TypeError.
-    pass
+    pass 
 
 
 def try_assign_tuple_index(items):
     # Try to assign 0 to items[0]. Tuples are immutable, so this raises TypeError.
-    pass
+    pass 
 
 
 def to_char(code):
     # Return the one-character string for this Unicode code point.
-    pass
+    return chr(code)
 
 
 def to_code(char):
     # Return the Unicode code point of this one-character string.
-    pass
+    return ord(char)
 
 
 def to_list(text):
     # Return the string as a list of single characters.
-    pass
+    return list(text)
 
 
 def join_chars(chars):
     # Join the list of characters into one string (no separator).
-    pass
+    return ''.join(chars)
 
 
 def round_value(value):
     # Return value rounded to the nearest integer using round().
-    pass
+    return round(value)
 
 
 def mixed_sum_type(a, b):
     # Return the type name of a + b.
-    pass
+    return type(a + b).__name__
 
 
 def is_nan(value):
     # Check if value is NaN. NaN is the only value not equal to itself.
-    pass
+    return value != value
 
 
 def concat_str_int(text, number):
     # Return text + number. Python does not convert implicitly, so this raises TypeError.
-    pass
+    pass 
 
 
 def from_bytes(data):
     # Decode bytes to a string (utf-8).
-    pass
+    return data.decode('utf-8')
 
 
 def aliased_lists():
     # Start with [1], bind a second name to the same list, append 2 via the second name.
     # Return the list seen through the first name - both names refer to one object.
-    pass
+    pass 
 
 
 def to_int_with_base(text, base):
     # Convert text to an integer written in the given base (2, 8, 16...).
     # With base 0 the prefix decides: "0b" binary, "0o" octal, "0x" hexadecimal.
-    pass
+    pass 
 
 
 def int_representations(value):

@@ -4,20 +4,24 @@ from collections import deque
 def slices(values):
     # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
     # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
-    pass
+    return (values[1:3], values[-2:], values[::2], values[::-1])    
 
 
 def edit_list(values):
     # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
     # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
-    pass
+    values.append(4)
+    values.insert(0, 0)
+    values.remove(2)
+    values.extend([5, 6])
+    return values.pop()
 
 
 def run_stack(operations):
     # A stack is last in, first out (LIFO). Use a list: append() to push, pop() to pop.
     # operations is a list of ("push", value) or ("pop",). Return the popped values in order.
     # Popping an empty stack raises IndexError.
-    pass
+    pass 
 
 
 def run_queue(operations):
