@@ -23,6 +23,7 @@ class Comparator:
             return "equal"
         else:
             return "greater"
+            
 
     def are_all_equal(self, values):
         # Check if all values are the same.

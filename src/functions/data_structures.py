@@ -21,7 +21,7 @@ def run_stack(operations):
     # A stack is last in, first out (LIFO). Use a list: append() to push, pop() to pop.
     # operations is a list of ("push", value) or ("pop",). Return the popped values in order.
     # Popping an empty stack raises IndexError.
-    pass 
+    pass
 
 
 def run_queue(operations):

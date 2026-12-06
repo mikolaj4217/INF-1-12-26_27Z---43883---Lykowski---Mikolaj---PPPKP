@@ -80,12 +80,12 @@ def append_item(items, item):
 
 def try_assign_string_index(text):
     # Try to assign "J" to text[0]. Strings are immutable, so this raises TypeError.
-    pass 
+    assignment = text[0] = "J"
 
 
 def try_assign_tuple_index(items):
     # Try to assign 0 to items[0]. Tuples are immutable, so this raises TypeError.
-    pass 
+    assignment = items[0] = 0
 
 
 def to_char(code):
