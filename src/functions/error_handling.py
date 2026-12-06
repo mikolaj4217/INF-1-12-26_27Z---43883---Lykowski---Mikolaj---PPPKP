@@ -1,36 +1,50 @@
 def safe_divide(a, b, default=None):
     # Divide a by b.
     # Return the default if b is zero.
-    pass
+    if b == 0:
+        return default
+    return a / b
 
 
 def parse_int(value, default=None):
     # Convert value to an integer.
     # Return the default if conversion fails.
-    pass
+    try:
+        return int(value)
+    except (ValueError, TypeError):
+        return default
 
 
 def get_element(values, index):
     # Return the value at index.
-    pass
+    try:
+        return values[index]
+    except IndexError:
+        return None
 
 
 def safe_get(mapping, key, default=None):
     # Return the default if key is not in mapping.
-    pass
+    try:
+        return mapping[key]
+    except KeyError:
+        return default
 
 
 def validate_age(age):
     # Raise ValueError if age is below 0 or above 120.
     # Return True for a valid age.
-    pass
+    if age < 0 or age > 120:
+        raise ValueError("Age must be between 0 and 120")
+    else:
+        return True
 
 
 def divide_report(a, b):
     # Return the list of blocks that ran, in order, for:
     # try: a / b  ->  except ZeroDivisionError  ->  else (only when no error)  ->  finally (always).
     # Append "try", "except", "else" and "finally" to the list inside those blocks.
-    pass
+    pass 
 
 
 def convert_with_log(value, log):

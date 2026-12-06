@@ -147,22 +147,22 @@ def to_int_with_base(text, base):
 
 def int_representations(value):
     # Return the tuple (binary, octal, hexadecimal) strings of value, e.g. "0b1010", "0o12", "0xa".
-    pass
+    pass 
 
 
 def complex_parts(value):
     # Return the tuple (real part, imaginary part, conjugate, absolute value) of a complex number.
-    pass
+    pass 
 
 
 def make_range(start, stop, step):
     # Return range(start, stop, step). stop is excluded and the range is immutable.
-    pass
+    pass 
 
 
 def make_single_tuple(value):
     # Return a one-element tuple. (value) is just value in parentheses - the comma makes a tuple.
-    pass
+    pass 
 
 
 def to_bytearray(text):
